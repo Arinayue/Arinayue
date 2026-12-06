@@ -52,6 +52,6 @@
 
 ### 💗 Thanks for visiting!
 
-`stay creative · keep coding · enjoy anime`
+`stay creative · keep coding · и иди нахуй`
 
 </div>

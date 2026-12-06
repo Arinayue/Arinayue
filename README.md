@@ -47,14 +47,6 @@
 
 </div>
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Arinayue&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff69b4&text_color=c9d1d9&icon_color=bd93f9&ring_color=ff69b4" alt="Arinayue GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arinayue&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff69b4&text_color=c9d1d9" alt="Most used languages" />
-
-</div>
 
 <div align="center">
 
